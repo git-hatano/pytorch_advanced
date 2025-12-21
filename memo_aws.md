@@ -52,4 +52,11 @@ EC2_pytorch を選ぶ
 起動するときはコンソールから。
 IPが変わるので、~/.ssh/confingも更新が必要
 
+## AWSにGithubからコードを持ってくる
+git clone https://github.com/git-hatano/pytorch_advanced.git
+
+## データセットをS3からダウンロード
+curl -L -o hymenoptera_data.zip https://download.pytorch.org/tutorial/hymenoptera_data.zip
+curl -L -o imagenet_class_index.json https://s3.amazonaws.com/deep-learning-models/image-models/imagenet_class_index.json
+
 
